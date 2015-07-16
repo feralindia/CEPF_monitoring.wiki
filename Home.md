@@ -16,7 +16,7 @@ This document provides the script used for the analysis along with comments and 
 
 Each section of this document is named after the R scripts used. Please note that we have used other software in conjunction with R , including but not only GRASS , GDAL and Quantum GIS . Also note, all the processing was done on Linux and the script may not work as expected on other operating systems. In some cases, a single “chunk” of code or script file has been broken down into sub-units for the sake of explanation.
 
-LANDSAT Analysis
+LANDSAT 7 Analysis
 ================
 
 The R scripts provided in the sub-folder "LANDSAT" are for three main steps in the analysis done on LANDSAT7 images.
@@ -54,14 +54,16 @@ The failure of the Scan Line Corrector (SLC) on May 31, 2003[ http://landsat.usg
 
 2.  The processing required to run the statistical approaches were too high given the volume of images to process.
 
-Derivation of data
-------------------
+Deriving Raster Indices
+-----------------------
+
+We used a number of indices, either as intermediate steps or as the final stage of the imagery analysis. This included normalised difference vegetation index (NDVI) for which maximum and median values were derived for the post monsoon season where we expected NDVIs to be the highest in the year. Other derived products were:
 
 -   NDVI per scene
 
 -   Maximum NDVI
 
--   Average NDVI
+-   Median NDVI
 
 -   Calculate Emissivity
 
