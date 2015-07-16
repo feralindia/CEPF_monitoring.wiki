@@ -19,7 +19,7 @@ Each section of this document is named after the R scripts used. Please note tha
 LANDSAT Analysis
 ================
 
-The R script provided below along with comments and notes in the margins is for three main steps in the analysis done on LANDSAT7 images.
+The R scripts provided in the sub-folder "LANDSAT" are for three main steps in the analysis done on LANDSAT7 images.
 
 1.  Pre-processing of the data to ensure geometric and radiometric consistency and removal of cloud and atmospheric effects.
 
@@ -32,20 +32,17 @@ Pre-processing
 
 The following steps are followed in this routine:
 
--   Load libraries
-  [Link to R Code](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/LoadLibs.R)
+-  [Control the sub-routines](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/ControlScript.R)
 
--   Define functions
+-   [Load libraries] (https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/LoadLibs.R)
 
-  [Link to R Code](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/LoadFuncts.R)
+-   [Define functions](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/LoadFuncts.R)
 
--   Define paths
+-   [Check Images](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/chekimgs.R)
 
--   Check Images
+-   [Select Images for Processing](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/selimgs.R)
 
--   Select Images for Processing
-
-Correction for LANDSAT 7
+[Correction for LANDSAT 7](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/lscorr.R)
 
 This section covers the radiometric corrections including cloud masking of LANDSAT 7 (LS7), image normalisation using the dark object subtraction (DOS4) algorithm as well as procedures for gap filling. These procedures are performed using GRASS and GDAL modules. Note that all images used for the analysis are level one terrain corrected which means that “the end result is a geometrically rectified product free from distortions related to the sensor (e.g. jitter, view angle effects), satellite (e.g. attitude deviations from nominal), and Earth (e.g. rotation, curvature, relief).”
 
