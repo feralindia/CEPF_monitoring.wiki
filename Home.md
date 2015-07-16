@@ -42,7 +42,7 @@ The following steps are followed in this routine:
 
 -   [Select Images for Processing](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/selimgs.R)
 
-[Correction for LANDSAT 7](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/lscorr.R)
+### [Correction for LANDSAT 7](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/lscorr.R)
 
 This section covers the radiometric corrections including cloud masking of LANDSAT 7 (LS7), image normalisation using the dark object subtraction (DOS4) algorithm as well as procedures for gap filling. These procedures are performed using GRASS and GDAL modules. Note that all images used for the analysis are level one terrain corrected which means that “the end result is a geometrically rectified product free from distortions related to the sensor (e.g. jitter, view angle effects), satellite (e.g. attitude deviations from nominal), and Earth (e.g. rotation, curvature, relief).”
 
