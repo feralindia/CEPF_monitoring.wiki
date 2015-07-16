@@ -34,18 +34,11 @@ The following steps are followed in this routine:
 
 -   Load libraries
 
-`    library(spgrass6)`
-    `library(R.utils)`
-    `library(zoo)`
-    `library(raster)`
-    `library(spatial.tools)`
-    `library(stringr)`
-    `library(timeDate)`
-    `library(zyp)`
-    `library(foreach)`
-    `library(doParallel)`
+[Link to R Code](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/LoadLibs.R)
 
 -   Define functions
+
+[Link to R Code](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/LoadFuncts.R)
 
 -   Define paths
 
