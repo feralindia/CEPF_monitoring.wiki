@@ -30,15 +30,17 @@ The R script provided below along with comments and notes in the margins is for 
 Pre-processing
 --------------
 
-Load libraries
+The following steps are followed in this routine:
 
-Define functions
+-   Load libraries
 
-Define paths
+-   Define functions
 
-Check Images
+-   Define paths
 
-Select Images for Processing
+-   Check Images
+
+-   Select Images for Processing
 
 Correction for LANDSAT 7
 
@@ -55,15 +57,15 @@ The failure of the Scan Line Corrector (SLC) on May 31, 2003[ http://landsat.usg
 Derivation of data
 ------------------
 
-NDVI per scene
+-   NDVI per scene
 
-Maximum NDVI
+-   Maximum NDVI
 
-Average NDVI
+-   Average NDVI
 
-Calculate Emissivity
+-   Calculate Emissivity
 
-Calculation for land surface temperature
+-   Calculation for land surface temperature
 
 Average calculations for land surface temperature
 
