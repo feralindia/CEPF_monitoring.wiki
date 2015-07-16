@@ -33,12 +33,11 @@ Pre-processing
 The following steps are followed in this routine:
 
 -   Load libraries
-
-[Link to R Code](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/LoadLibs.R)
+  [Link to R Code](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/LoadLibs.R)
 
 -   Define functions
 
-[Link to R Code](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/LoadFuncts.R)
+  [Link to R Code](https://github.com/feralindia/CEPF_monitoring/blob/master/LANDSAT7/LoadFuncts.R)
 
 -   Define paths
 
