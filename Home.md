@@ -34,16 +34,16 @@ The following steps are followed in this routine:
 
 -   Load libraries
 
-    library(spgrass6)
-    library(R.utils)
-    library(zoo)
-    library(raster)
-    library(spatial.tools)
-    library(stringr)
-    library(timeDate)
-    library(zyp)
-    library(foreach)
-    library(doParallel)
+`    library(spgrass6)`
+    `library(R.utils)`
+    `library(zoo)`
+    `library(raster)`
+    `library(spatial.tools)`
+    `library(stringr)`
+    `library(timeDate)`
+    `library(zyp)`
+    `library(foreach)`
+    `library(doParallel)`
 
 -   Define functions
 
